@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Survival</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⌨️ Typing Survival</h1>
+    <p class="instructions">Type the falling words before they hit the bottom. You have 3 lives.</p>
+
+    <div class="stats">
+      <span>Score: <span id="score">0</span></span>
+      <span>Lives: <span id="lives">3</span></span>
+      <span>High Score: <span id="highScore">0</span></span>
+      <span>Level: <span id="level">1</span></span>
+    </div>
+
+    <div id="game-area"></div>
+
+    <input type="text" id="word-input" placeholder="Type here..." disabled />
+    <button id="start-btn">Start Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
